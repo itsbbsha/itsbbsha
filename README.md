@@ -59,10 +59,10 @@ A gamified productivity application featuring an interactive virtual desk compan
 - [x] JavaScript Fundamentals
 - [x] Git and GitHub
 - [x] Build and deploy a web application
-- [ ] TypeScript
-- [ ] React
-- [ ] Node.js and Express
-- [ ] PostgreSQL
+- [x] TypeScript
+- [x] React
+- [x] Node.js and Express
+- [x] PostgreSQL
 - [ ] Full-stack development
 - [ ] Applied Artificial Intelligence
 - [ ] Embedded Systems and IoT
