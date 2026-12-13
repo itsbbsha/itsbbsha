@@ -96,7 +96,12 @@ Embedded systems, robotics, IoT and intelligent software applications.
 
 Institute of Engineering (IOE), Pashchimanchal Campus  
 Tribhuvan University, Nepal
+## Connect with Me
 
-## Connect
+<a href="https://www.linkedin.com/in/bibisha-bhattarai">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/itsbbsha">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-[GitHub](https://github.com/itsbbsha) · [FocusOS](https://focusos-pixel.vercel.app)
