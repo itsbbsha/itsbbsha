@@ -1,88 +1,102 @@
-# Hi there, I'm Bibisha Bhattarai 👋
+# Hi, I'm Bibisha Bhattarai.
 
-### Engineering Student | Aspiring Software Engineer | Tech Enthusiast
+**Engineering Student | Software Development | Intelligent Systems**
 
-I'm a final-year Electronics, Communication and Information Engineering student at IOE, Western Region Campus, Nepal.
+I'm a final-year Electronics, Communication and Information Engineering student at IOE, Pashchimanchal Campus, Nepal.
 
-I enjoy building software, exploring emerging technologies, and turning creative ideas into practical applications.
+I enjoy building software, working with electronics and exploring how the two can come together. My academic and personal projects have allowed me to explore web development, mobile applications, embedded systems and deep learning.
 
-- 📍 Based in Pokhara, Nepal
-- 🌱 Currently learning TypeScript and React
-- 💻 Interested in full-stack software engineering
-- 🤖 Passionate about AI, electronics, robotics and IoT
-- 🚀 Learning by building real-world projects
+I'm currently focusing on full-stack development while continuing to explore AI, robotics and hardware-software integration.
 
----
+Based in Pokhara, Nepal.
 
-## 🛠️ Languages and Tools
+## Technical Skills
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+**Programming Languages**
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,dart" alt="C, C++, Python, JavaScript and Dart" />
+</p>
 
-## 🚀 Featured Project
+**Web and Mobile Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,flutter" alt="HTML, CSS and Flutter" />
+</p>
+
+**Development Tools and Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,vercel" alt="Git, GitHub, VS Code, Arduino and Vercel" />
+</p>
+
+**Additional Experience**
+
+ESP32 · Bluetooth Communication · REST APIs · LocalStorage · Hardware Prototyping · WiFi Sensing
+
+## Selected Projects
 
 ### FocusOS — Personal Productivity Workspace
 
-A gamified productivity application featuring an interactive virtual desk companion named Pixel.
+A gamified productivity web application designed to help students and developers manage daily tasks, focus sessions and learning progress.
 
-**Key Features:**
+Features include a Pomodoro timer, daily missions, an interactive virtual desk companion, XP rewards, learning streaks, activity visualisation and GitHub profile integration.
 
-- Pomodoro focus timer
-- Daily mission management
-- Interactive virtual companion
-- XP rewards and level progression
-- Learning streak and activity heatmap
-- GitHub profile integration
-- Persistent browser storage
-- Responsive dark and light themes
+**Technologies:** HTML, CSS, JavaScript, REST API, LocalStorage
 
-**Tech Stack:** HTML, CSS, JavaScript, LocalStorage and REST API.
+[Live Demo](https://focusos-pixel.vercel.app) · [Source Code](https://github.com/itsbbsha/FocusOS)
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://focusos-pixel.vercel.app)
+### Voice Assistive Mobility System
 
-[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/itsbbsha/FocusOS)
+**Undergraduate Minor Project**
 
----
+A team-based engineering project exploring voice-controlled mobility assistance through embedded systems and mobile application development.
 
-## 📚 My Learning Journey
+The prototype integrates speech recognition, Bluetooth communication, motor control and ultrasonic obstacle detection.
 
-- [x] C and C++ Programming
-- [x] HTML and CSS
-- [x] JavaScript Fundamentals
-- [x] Git and GitHub
-- [x] Build and deploy a web application
-- [x] TypeScript
-- [x] React
-- [x] Node.js and Express
-- [x] PostgreSQL
-- [ ] Full-stack development
-- [ ] Applied Artificial Intelligence
-- [ ] Embedded Systems and IoT
+My contributions included hardware implementation, Flutter application development, programming and hardware-software integration.
 
----
+**Technologies:** ESP32, C/C++, Flutter, Dart, Arduino
 
-## 💡 Areas of Interest
+[Project Repository](https://github.com/itsbbsha/voice_assistive_mobility_system)
 
-- Software Engineering
-- Full-Stack Web Development
-- Artificial Intelligence
-- Embedded Systems
-- Robotics and IoT
+### WiFi CSI-Based Human Activity Recognition
 
----
+**Final-Year Major Project — In Progress**
 
-## 🤝 Connect With Me
+An engineering research project exploring device-free human activity recognition using WiFi Channel State Information and deep learning.
 
-[![GitHub](https://img.shields.io/badge/GitHub-itsbbsha-181717?style=for-the-badge&logo=github)](https://github.com/itsbbsha)
+The system uses multiple ESP32-S3 receivers to collect wireless signal data and investigates CNN and CNN-LSTM models for activity classification.
 
----
+**Technologies:** Python, ESP32-S3, WiFi CSI, CNN, CNN-LSTM
 
-*Always curious. Always learning. Always building.*
+Further documentation and source code will be added when available for public sharing.
+
+## Learning and Development
+
+**Current learnings**
+
+- TypeScript and React
+- Data structures and algorithms
+- Software engineering fundamentals
+- AI-assisted software development
+- Node.js and Express
+- PostgreSQL and database design
+- Full-stack application development
+- Software testing and deployment
+- Applied AI and LLM integration
+
+**Long-term interests**
+
+Embedded systems, robotics, IoT and intelligent software applications.
+
+## Education
+
+**Bachelor's in Electronics, Communication and Information Engineering**
+
+Institute of Engineering (IOE), Pashchimanchal Campus  
+Tribhuvan University, Nepal
+
+## Connect
+
+[GitHub](https://github.com/itsbbsha) · [FocusOS](https://focusos-pixel.vercel.app)
