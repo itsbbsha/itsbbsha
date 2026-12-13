@@ -2,7 +2,7 @@
 
 **Engineering Student | Software Development | Intelligent Systems**
 
-I'm a final-year Electronics, Communication and Information Engineering student at IOE, Pashchimanchal Campus, Nepal.
+I'm Electronics, Communication Information and Technology Engineering student at IOE, Pashchimanchal Campus, Nepal.
 
 I enjoy building software, working with electronics and exploring how the two can come together. My academic and personal projects have allowed me to explore web development, mobile applications, embedded systems and deep learning.
 
