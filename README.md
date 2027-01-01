@@ -1,5 +1,9 @@
-# Hi, I'm Bibisha Bhattarai.
-
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" width="100%" alt="Bibisha Bhattarai">
+  </picture>
+</p> 
 **Engineering Student | Software Development | Intelligent Systems**
 
 I'm Electronics, Communication Information and Technology Engineering student at IOE, Pashchimanchal Campus, Nepal.
