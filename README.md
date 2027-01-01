@@ -4,7 +4,6 @@
     <img src="assets/header-light.svg" width="100%" alt="Bibisha Bhattarai">
   </picture>
 </p> 
-**Engineering Student | Software Development | Intelligent Systems**
 
 Engineering student from Pokhara, Nepal, exploring full-stack development and AI/ML through personal projects and academic research.
 
