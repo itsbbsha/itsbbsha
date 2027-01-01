@@ -6,13 +6,8 @@
 </p> 
 **Engineering Student | Software Development | Intelligent Systems**
 
-I'm Electronics, Communication Information and Technology Engineering student at IOE, Pashchimanchal Campus, Nepal.
+Engineering student from Pokhara, Nepal, exploring full-stack development and AI/ML through personal projects and academic research.
 
-I enjoy building software, working with electronics and exploring how the two can come together. My academic and personal projects have allowed me to explore web development, mobile applications, embedded systems and deep learning.
-
-I'm currently focusing on full-stack development while continuing to explore AI, robotics and hardware-software integration.
-
-Based in Pokhara, Nepal.
 
 ## Technical Skills
 
