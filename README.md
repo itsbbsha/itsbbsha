@@ -1,105 +1,44 @@
+
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <img src="assets/header-light.svg" width="100%" alt="Bibisha Bhattarai">
   </picture>
-</p> 
+</p>
 
 Engineering student from Pokhara, Nepal, exploring full-stack development and AI/ML through personal projects and academic research.
 
+**Open to work, internships and remote opportunities.**
 
-## Technical Skills
+[LinkedIn](https://www.linkedin.com/in/bibisha-bhattarai) · [Repositories](https://github.com/itsbbsha?tab=repositories)
 
-**Programming Languages**
+### Featured Projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,dart" alt="C, C++, Python, JavaScript and Dart" />
-</p>
+**[FocusOS](https://github.com/itsbbsha/FocusOS)** — A gamified productivity workspace featuring focus sessions, daily missions, learning streaks and GitHub integration. [Live Demo](https://focusos-pixel.vercel.app)
 
-**Web and Mobile Development**
+**[Voice Assistive Mobility System](https://github.com/itsbbsha/voice_assistive_mobility_system)** — A team-based engineering project integrating voice recognition, Bluetooth communication, motor control and obstacle detection using ESP32 and Flutter.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,flutter" alt="HTML, CSS and Flutter" />
-</p>
+**WiFi CSI-Based Human Activity Recognition** — Final-year research exploring device-free human activity recognition using ESP32-S3, wireless sensing and CNN/CNN-LSTM models. Currently in progress.
 
-**Development Tools and Platforms**
+### Technical Skills
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,vercel" alt="Git, GitHub, VS Code, Arduino and Vercel" />
+  <img src="https://skillicons.dev/icons?i=js,python,c,cpp,dart,html,css,flutter,git,arduino,vscode,vercel&perline=12" alt="Technical skills">
 </p>
 
-**Additional Experience**
+**Additional experience:** ESP32, REST APIs, Bluetooth communication, WiFi sensing and hardware-software integration.
 
-ESP32 · Bluetooth Communication · REST APIs · LocalStorage · Hardware Prototyping · WiFi Sensing
+### Currently Exploring
 
-## Selected Projects
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `AI/ML`
 
-### FocusOS — Personal Productivity Workspace
+### Education
 
-A gamified productivity web application designed to help students and developers manage daily tasks, focus sessions and learning progress.
+**Electronics, Communication and Information Engineering**
 
-Features include a Pomodoro timer, daily missions, an interactive virtual desk companion, XP rewards, learning streaks, activity visualisation and GitHub profile integration.
-
-**Technologies:** HTML, CSS, JavaScript, REST API, LocalStorage
-
-[Live Demo](https://focusos-pixel.vercel.app) · [Source Code](https://github.com/itsbbsha/FocusOS)
-
-### Voice Assistive Mobility System
-
-**Undergraduate Minor Project**
-
-A team-based engineering project exploring voice-controlled mobility assistance through embedded systems and mobile application development.
-
-The prototype integrates speech recognition, Bluetooth communication, motor control and ultrasonic obstacle detection.
-
-My contributions included hardware implementation, Flutter application development, programming and hardware-software integration.
-
-**Technologies:** ESP32, C/C++, Flutter, Dart, Arduino
-
-[Project Repository](https://github.com/itsbbsha/voice_assistive_mobility_system)
-
-### WiFi CSI-Based Human Activity Recognition
-
-**Final-Year Major Project — In Progress**
-
-An engineering research project exploring device-free human activity recognition using WiFi Channel State Information and deep learning.
-
-The system uses multiple ESP32-S3 receivers to collect wireless signal data and investigates CNN and CNN-LSTM models for activity classification.
-
-**Technologies:** Python, ESP32-S3, WiFi CSI, CNN, CNN-LSTM
-
-Further documentation and source code will be added when available for public sharing.
-
-## Learning and Development
-
-**Current learnings**
-
-- TypeScript and React
-- Data structures and algorithms
-- Software engineering fundamentals
-- AI-assisted software development
-- Node.js and Express
-- PostgreSQL and database design
-- Full-stack application development
-- Software testing and deployment
-- Applied AI and LLM integration
-
-**Long-term interests**
-
-Embedded systems, robotics, IoT and intelligent software applications.
-
-## Education
-
-**Bachelor's in Electronics, Communication and Information Engineering**
-
-Institute of Engineering (IOE), Pashchimanchal Campus  
+Institute of Engineering, Pashchimanchal Campus  
 Tribhuvan University, Nepal
-## Connect with Me
 
-<a href="https://www.linkedin.com/in/bibisha-bhattarai">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/itsbbsha">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+---
 
+<sub>Banner artwork: [Panorama of the Eight Views of Kanasawa under a Full Moon](https://www.metmuseum.org/art/collection/search/56591) (1857), Utagawa Hiroshige · Public Domain.</sub>
